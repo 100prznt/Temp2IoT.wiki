@@ -25,7 +25,7 @@ Install the latest version of **ESP8266 Microgear** library.
 ## 4. Install the Board
 Go to Tools > Board > Boards Manager, then search for **esp8266**.
 
-![Arduino IDE board manager](https://raw.githubusercontent.com/100prznt/Temp2IoT/master/docu/ide_borads.png)
+![Arduino IDE board manager](https://raw.githubusercontent.com/100prznt/Temp2IoT/master/docu/ide_boards.png)
 
 Install the latest version of **esp8266** package from __ESP8266 Community__.
 
