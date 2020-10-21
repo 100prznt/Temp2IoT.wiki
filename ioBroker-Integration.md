@@ -2,7 +2,7 @@
 Define a new device (e.g. "Temp2IoT") under userdata with one state for the temperature measvalue.
 
 ### Sample
-Device and state tree:
+Device and state tree (sample screenshot from another project):
 ![ioBroker objects](https://raw.githubusercontent.com/100prznt/EzoGateway/master/docu/ioBrokerImplementation/objects.png)
 
 
