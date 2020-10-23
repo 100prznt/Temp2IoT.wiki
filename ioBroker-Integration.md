@@ -20,7 +20,7 @@ const idTemp = '0_userdata.0.Temp2IoT.Temperatur';
 schedule('* * * * *', function() { //every minute
     request(url, function(error, response, result) {
         let obj = JSON.parse(result);
-        setState(idTemp, temperature, true);
+        setState(idTemp, obj.temperature, true);
     });
 });
 ```
