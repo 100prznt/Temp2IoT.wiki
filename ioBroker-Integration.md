@@ -13,7 +13,7 @@ State settings:
 ## Script
 Create a new script:
 ```
-const url = 'http://<Temp2IoT IP>/api/fetch';
+const url = 'http://<Temp2IoT IP>/api';
 const idTemp = '0_userdata.0.Temp2IoT.Temperatur';
  
 
