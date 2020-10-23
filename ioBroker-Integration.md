@@ -3,12 +3,12 @@ Define a new device (e.g. "Temp2IoT") under userdata with one state for the temp
 
 ### Sample
 Device and state tree (sample screenshot from another project):
-![ioBroker objects](https://raw.githubusercontent.com/100prznt/EzoGateway/master/docu/ioBrokerImplementation/objects.png)
+![ioBroker objects](https://raw.githubusercontent.com/100prznt/Temp2IoT/master/docu/iobroker_objects.png)
 
 
 State settings:
-![ioBroker objects](https://raw.githubusercontent.com/100prznt/EzoGateway/master/docu/ioBrokerImplementation/state_detail.png)
- Set the type to `numeric` and add a `unit` attribute if needed.
+![ioBroker objects](https://raw.githubusercontent.com/100prznt/Temp2IoT/master/docu/iobroker_object.png)
+Set the type to `numeric` and add a `unit` attribute if needed.
 
 ## Script
 Create a new script:
@@ -24,3 +24,6 @@ schedule('* * * * *', function() { //every minute
     });
 });
 ```
+
+### Sample view in ioBroker
+![ioBroker objects](https://raw.githubusercontent.com/100prznt/Temp2IoT/master/docu/iobroker_script.png)
