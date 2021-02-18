@@ -14,7 +14,7 @@ In the Arduino IDE, go to File > Preferences. Add the following URL to the filed
 
 ![Arduino IDE preferences dialog](https://raw.githubusercontent.com/100prznt/Temp2IoT/master/docu/ide_preferences.png)
 
-`http://arduino.esp8266.com/stable/package_esp8266com_index.json`
+`https://arduino.esp8266.com/stable/package_esp8266com_index.json`
 
 ## 3. Install the ESP8266 Library
 Go to Sketch > Include Library > Manage Libraries, then in the search box enter **microgear**.
