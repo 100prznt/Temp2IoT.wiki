@@ -14,13 +14,15 @@ Set the type to `numeric` and add a `unit` attribute if needed.
 Create a new script:
 ```
 const url = 'http://<Temp2IoT IP>/api';
-const idTemp = '0_userdata.0.Temp2IoT.Temperatur';
+const idTemp1 = '0_userdata.0.Temp2IoT.Temperatur_Water';
+const idTemp2 = '0_userdata.0.Temp2IoT.Temperatur_Ambi';
  
 
 schedule('* * * * *', function() { //every minute
     request(url, function(error, response, result) {
         let obj = JSON.parse(result);
-        setState(idTemp,  parseFloat(obj.temperature), true);
+        setState(idTemp1,  parseFloat(obj.sensors['0'].value), true);
+        setState(idTemp2,  parseFloat(obj.sensors['1'].value), true);
     });
 });
 ```
