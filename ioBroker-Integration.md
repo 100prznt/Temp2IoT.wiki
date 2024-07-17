@@ -27,5 +27,29 @@ schedule('* * * * *', function() { //every minute
 });
 ```
 
+## Script with axios.get():
+```
+const axios = require('axios');
+
+const url = 'http://<Temp2IoT IP>/api';
+const idTemp1 = '0_userdata.0.Temp2IoT.Temperatur_Water';
+const idTemp2 = '0_userdata.0.Temp2IoT.Temperatur_Ambi';
+ 
+
+schedule('* * * * *', async function() { //every minute
+    try
+    {
+        let response = await axios.get(url);
+        let obj = response.data;
+        setState(idTemp1,  parseFloat(obj.sensors['0'].Value), true);
+        setState(idTemp2,  parseFloat(obj.sensors['1'].Value), true);
+    }
+    catch (error)
+    {
+        log(exMsg, 'error');
+    }
+});
+```
+
 ### Sample view in ioBroker
 ![ioBroker objects](https://raw.githubusercontent.com/100prznt/Temp2IoT/master/docu/iobroker_script.png)
