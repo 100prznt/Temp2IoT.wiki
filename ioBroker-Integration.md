@@ -41,8 +41,8 @@ schedule('* * * * *', async function() { //every minute
     {
         let response = await axios.get(url);
         let obj = response.data;
-        setState(idTemp1,  parseFloat(obj.sensors['0'].Value), true);
-        setState(idTemp2,  parseFloat(obj.sensors['1'].Value), true);
+        setState(idTemp1, obj.sensors['1'].value, true);
+        setState(idTemp2, obj.sensors['2'].value, true);
     }
     catch (error)
     {
